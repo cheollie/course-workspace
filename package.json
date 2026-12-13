@@ -1,0 +1,15 @@
+{
+  "name": "course-workspace",
+  "private": true,
+  "version": "0.1.0",
+  "scripts": {
+    "dev": "concurrently -k -n api,web \"npm:dev:api\" \"npm:dev:web\"",
+    "dev:api": "node scripts/backend.mjs serve",
+    "dev:web": "npm --prefix frontend run dev",
+    "build": "npm --prefix frontend run build",
+    "test": "node scripts/backend.mjs test"
+  },
+  "devDependencies": {
+    "concurrently": "^9.1.0"
+  }
+}
