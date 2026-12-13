@@ -2,7 +2,7 @@
 
 A self-hosted study workspace, planned to turn a student's own course materials into digestible, source-linked lessons and practice. Bring your own API key.
 
-**Status: development scaffold.** The frontend, backend health endpoint, local configuration and development commands work. Uploads, extraction, generation, chat, course storage and rich-text notes are not implemented yet. No model calls are made.
+**Status: reusable study template.** The React reader includes collapsible lesson navigation, equations, worked examples, saved practice/quiz attempts, source companion, shared notes with Markdown export, flashcards, formula sheet, condensed notes, video lightbox, focus and fullscreen controls. An original three-lesson sample course drives the UI. The backend health endpoint and local development commands work. Uploads, extraction, generation, chat, PDF ingestion, database course storage and rich-text notes are not implemented yet. No model calls are made.
 
 ## Local setup
 
@@ -57,3 +57,7 @@ This scaffold is intended for local use. Authentication, public hosting and mult
 ## License
 
 License selection is pending. No open-source license has been granted yet.
+
+## Sample content and storage
+
+`frontend/src/course.ts` holds typed original demo lessons, separate from the renderer. Sample source pages are authored HTML, not imported professor slides. The optional 3Blue1Brown video loads from YouTube only when opened; it requires internet access. Equations and fonts are bundled locally with KaTeX. Personal notes, attempts, review flags and the current view save in browser localStorage with a course-specific key. Export notes before clearing browser data. This is the first template port; it is not yet a full course-schema or generation implementation.
