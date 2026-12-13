@@ -15,14 +15,16 @@ python -m venv .venv
 Install backend dependencies on Windows:
 
 ```powershell
-.venv\Scripts\python.exe -m pip install -e "./backend[dev]"
+.venv\Scripts\python.exe -m pip install -r backend/requirements-lock.txt
+.venv\Scripts\python.exe -m pip install --no-deps -e "./backend[dev]"
 Copy-Item .env.example .env
 ```
 
 On macOS/Linux:
 
 ```sh
-.venv/bin/python -m pip install -e './backend[dev]'
+.venv/bin/python -m pip install -r backend/requirements-lock.txt
+.venv/bin/python -m pip install --no-deps -e './backend[dev]'
 cp .env.example .env
 ```
 
